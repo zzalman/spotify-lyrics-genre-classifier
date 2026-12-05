@@ -2,7 +2,7 @@
 
 An end-to-end Natural Language Processing (NLP) and Machine Learning web application that predicts the musical genre of a song from its lyrics across **6 distinct categories**: **Pop**, **Rap**, **Rock**, **Latin**, **R&B**, and **EDM**.
 
-> **Live Web Application:** [Open Streamlit App]([https://your-app-name.streamlit.app](https://spotifygenreclassifier.streamlit.app/) 
+> **Live Web Application:** [Open Streamlit App]([https://spotifygenreclassifier.app](https://spotifygenreclassifier.streamlit.app/) 
 ---
 
 ## 📌 Project Overview
